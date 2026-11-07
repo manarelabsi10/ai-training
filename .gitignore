@@ -1,9 +1,13 @@
-.env
 .venv/
 __pycache__/
 *.py[cod]
+temp_auto_push.bat
 .streamlit/secrets.toml
 *.log
 src/speculative_system/chroma_db/
 JSON-chat-history/
 settings.json
+.gitignore
+branch_structure.json
+config.bat
+node_modules
